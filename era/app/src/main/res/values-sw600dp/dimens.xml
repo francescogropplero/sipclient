@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Larger FABs on tablets -->
+    <dimen name="fab_call_size">80dp</dimen>
+    <dimen name="fab_call_icon_size">36dp</dimen>
+    <dimen name="call_state_icon_size">72dp</dimen>
+
+    <!-- Keep original padding on tablets -->
+    <dimen name="call_buttons_padding_bottom">28dp</dimen>
+</resources>

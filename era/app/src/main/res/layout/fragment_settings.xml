@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_color"
+    tools:context="era.ui.settings.SettingsFragment"
+    >
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingStart="20dp"
+            android:paddingTop="16dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="16dp">
+
+            <!-- LANGUAGE SECTION (invariata) -->
+            <TextView
+                android:id="@+id/language_section_header"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/language_menu_settings"
+                android:textAppearance="@style/TextAppearance.App.SectionHeader"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.flexbox.FlexboxLayout
+                android:id="@+id/language_buttons_flexbox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:alignItems="center"
+                app:flexWrap="wrap"
+                app:justifyContent="center"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/language_section_header">
+
+                <!-- Tutti i Chip lingua (invariati) -->
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/Italiano" style="@style/Widget.App.Chip.Choice"
+                    android:layout_width="wrap_content" android:layout_height="60dp"
+                    android:layout_margin="5dp" android:checkable="true"
+                    android:text="@string/italiano"
+                    android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="17sp"
+                    app:chipBackgroundColor="@android:color/transparent"
+                    app:chipCornerRadius="30dp" app:chipIcon="@drawable/italy"
+                    app:chipIconSize="28dp" app:chipIconVisible="true" app:chipMinHeight="60dp"
+                    app:chipStrokeColor="@color/side_menu" app:chipStrokeWidth="1.5dp"
+                    app:iconStartPadding="6dp" app:textStartPadding="8dp" app:textEndPadding="10dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/Deutsch" style="@style/Widget.App.Chip.Choice"
+                    android:layout_width="wrap_content" android:layout_height="60dp"
+                    android:layout_margin="5dp" android:checkable="true" android:text="@string/Deutsch"
+                    android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="17sp"
+                    app:chipBackgroundColor="@android:color/transparent"
+                    app:chipCornerRadius="30dp" app:chipIcon="@drawable/germany"
+                    app:chipIconSize="28dp" app:chipIconVisible="true" app:chipMinHeight="60dp"
+                    app:chipStrokeColor="@color/side_menu" app:chipStrokeWidth="1.5dp"
+                    app:iconStartPadding="6dp" app:textStartPadding="8dp" app:textEndPadding="10dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/English" style="@style/Widget.App.Chip.Choice"
+                    android:layout_width="wrap_content" android:layout_height="60dp"
+                    android:layout_margin="5dp" android:checkable="true"
+                    android:text="@string/English"
+                    android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="17sp"
+                    app:chipBackgroundColor="@android:color/transparent"
+                    app:chipCornerRadius="30dp" app:chipIcon="@drawable/unitedkingdom"
+                    app:chipIconSize="28dp" app:chipIconVisible="true" app:chipMinHeight="60dp"
+                    app:chipStrokeColor="@color/side_menu" app:chipStrokeWidth="1.5dp"
+                    app:iconStartPadding="6dp" app:textStartPadding="8dp" app:textEndPadding="10dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/Español" style="@style/Widget.App.Chip.Choice"
+                    android:layout_width="wrap_content" android:layout_height="60dp"
+                    android:layout_margin="5dp" android:checkable="true"
+                    android:text="@string/Español"
+                    android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="17sp"
+                    app:chipBackgroundColor="@android:color/transparent"
+                    app:chipCornerRadius="30dp" app:chipIcon="@drawable/spain"
+                    app:chipIconSize="28dp" app:chipIconVisible="true" app:chipMinHeight="60dp"
+                    app:chipStrokeColor="@color/side_menu" app:chipStrokeWidth="1.5dp"
+                    app:iconStartPadding="6dp" app:textStartPadding="8dp" app:textEndPadding="10dp" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/Français" style="@style/Widget.App.Chip.Choice"
+                    android:layout_width="wrap_content" android:layout_height="60dp"
+                    android:layout_margin="5dp" android:checkable="true"
+                    android:text="@string/Français"
+                    android:textAllCaps="false" android:textColor="@color/text_primary" android:textSize="17sp"
+                    app:chipBackgroundColor="@android:color/transparent"
+                    app:chipCornerRadius="30dp" app:chipIcon="@drawable/france"
+                    app:chipIconSize="28dp" app:chipIconVisible="true" app:chipMinHeight="60dp"
+                    app:chipStrokeColor="@color/side_menu" app:chipStrokeWidth="1.5dp"
+                    app:iconStartPadding="6dp" app:textStartPadding="8dp" app:textEndPadding="10dp" />
+
+            </com.google.android.flexbox.FlexboxLayout>
+
+            <!-- CONFIGURATION SECTION (stile Home + cerchio azzurro + icona bianca) -->
+            <TextView
+                android:id="@+id/config_section_header"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="10dp"
+                android:text="@string/settings_section_configuration"
+                android:textAppearance="@style/TextAppearance.App.SectionHeader"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/language_buttons_flexbox" />
+
+            <com.google.android.flexbox.FlexboxLayout
+                android:id="@+id/settings_buttons_flexbox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                app:flexDirection="column"
+                app:flexWrap="nowrap"
+                app:justifyContent="space_around"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/config_section_header">
+
+                <!-- SIP Settings -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/sip_settings"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:layout_marginBottom="16dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/card_surface"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="4dp"
+                    app:strokeColor="@color/side_menu"
+                    app:strokeWidth="1.5dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp">
+
+                        <FrameLayout
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:background="@drawable/home_icon_circle_bg">
+                            <ImageView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_menu_settings"
+                                app:tint="@android:color/white" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="18dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/sip_settings"
+                                android:textAppearance="@style/TextAppearance.App.CardTitle" />
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="3dp"
+                                android:alpha="0.65"
+                                android:text="@string/sip_settings_subtitle"
+                                android:textAppearance="@style/TextAppearance.App.CardSubtitle" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:alpha="0.5"
+                            android:src="@drawable/ic_chevron_right" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Brightness Settings -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/advanced_brightness_settings"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:layout_marginBottom="16dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardBackgroundColor="@color/card_surface"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="4dp"
+                    app:strokeColor="@color/side_menu"
+                    app:strokeWidth="1.5dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp">
+
+                        <FrameLayout
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:background="@drawable/home_icon_circle_bg">
+                            <ImageView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_menu_brightness"
+                                app:tint="@android:color/white" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="18dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/advanced_settings"
+                                android:textAppearance="@style/TextAppearance.App.CardTitle" />
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="3dp"
+                                android:alpha="0.65"
+                                android:text="@string/brightness_settings_subtitle"
+                                android:textAppearance="@style/TextAppearance.App.CardSubtitle" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:alpha="0.5"
+                            android:src="@drawable/ic_chevron_right" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Technician Mode -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/technician_mode_settings"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:layout_marginBottom="16dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    app:cardBackgroundColor="@color/card_surface"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="4dp"
+                    app:strokeColor="@color/side_menu"
+                    app:strokeWidth="1.5dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp">
+
+                        <FrameLayout
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:background="@drawable/home_icon_circle_bg">
+                            <ImageView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_handyman"
+                                app:tint="@android:color/white" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="18dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/technician_mode"
+                                android:textAppearance="@style/TextAppearance.App.CardTitle" />
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="3dp"
+                                android:alpha="0.65"
+                                android:text="@string/technician_mode_subtitle"
+                                android:textAppearance="@style/TextAppearance.App.CardSubtitle" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:alpha="0.5"
+                            android:src="@drawable/ic_chevron_right" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Change PIN -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/change_pin_settings"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:layout_marginBottom="16dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/card_surface"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="4dp"
+                    app:strokeColor="@color/side_menu"
+                    app:strokeWidth="1.5dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp">
+
+                        <FrameLayout
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:background="@drawable/home_icon_circle_bg">
+                            <ImageView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_change_pin"
+                                app:tint="@android:color/white" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="18dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/change_pin"
+                                android:textAppearance="@style/TextAppearance.App.CardTitle" />
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="3dp"
+                                android:alpha="0.65"
+                                android:text="@string/change_pin_subtitle"
+                                android:textAppearance="@style/TextAppearance.App.CardSubtitle" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:alpha="0.5"
+                            android:src="@drawable/ic_chevron_right" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Contacts Settings -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/contacts_settings"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:layout_marginBottom="16dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/card_surface"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="4dp"
+                    app:strokeColor="@color/side_menu"
+                    app:strokeWidth="1.5dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp">
+
+                        <FrameLayout
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:background="@drawable/home_icon_circle_bg">
+                            <ImageView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/ic_settings_phone"
+                                app:tint="@android:color/white" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="18dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/settings_call_log_card"
+                                android:textAppearance="@style/TextAppearance.App.CardTitle" />
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="3dp"
+                                android:alpha="0.65"
+                                android:text="@string/contacts_settings_subtitle"
+                                android:textAppearance="@style/TextAppearance.App.CardSubtitle" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:alpha="0.5"
+                            android:src="@drawable/ic_chevron_right" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Supervision Settings -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/supervision_settings"
+                    android:layout_width="match_parent"
+                    android:layout_height="88dp"
+                    android:layout_marginBottom="16dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="@color/card_surface"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="4dp"
+                    app:strokeColor="@color/side_menu"
+                    app:strokeWidth="1.5dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingStart="20dp"
+                        android:paddingEnd="20dp">
+
+                        <FrameLayout
+                            android:layout_width="52dp"
+                            android:layout_height="52dp"
+                            android:background="@drawable/home_icon_circle_bg">
+                            <ImageView
+                                android:layout_width="28dp"
+                                android:layout_height="28dp"
+                                android:layout_gravity="center"
+                                android:src="@drawable/settings_input_component_24px"
+                                app:tint="@android:color/white" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="18dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/supervisions_settings_title"
+                                android:textAppearance="@style/TextAppearance.App.CardTitle" />
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="3dp"
+                                android:alpha="0.65"
+                                android:text="@string/supervision_settings_subtitle"
+                                android:textAppearance="@style/TextAppearance.App.CardSubtitle" />
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:alpha="0.5"
+                            android:src="@drawable/ic_chevron_right" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- INVISIBLE SPACER (ripristinato!) -->
+                <View
+                    android:id="@+id/change_pin_settings_inv2"
+                    android:layout_width="match_parent"
+                    android:layout_height="0dp"
+                    android:visibility="gone" />
+
+            </com.google.android.flexbox.FlexboxLayout>
+
+            <!-- Version label -->
+            <TextView
+                android:id="@+id/version_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="8dp"
+                android:alpha="0.6"
+                android:textAppearance="@style/TextAppearance.App.DialogHint"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/settings_buttons_flexbox"
+                tools:text="Version: 1.0" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

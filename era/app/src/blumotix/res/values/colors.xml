@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="side_menu">#006AA3</color>
+    <color name="background_color">#EEF4F8</color>
+    <color name="highlighted_side_item">#0270AB</color>
+    <color name="shade01">#004970</color>
+    <color name="shade02">#006AA3</color>
+    <color name="card_surface">#FFFFFF</color>
+    <color name="hero_gradient_start">#38BDF8</color>
+    <color name="hero_gradient_end">#006AA3</color>
+</resources>

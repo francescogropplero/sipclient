@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CustomTimePickerStyle" parent="android:Widget.Material.TimePicker">
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:colorAccent">#FFFFFF</item>
+        <item name="android:colorControlNormal">#FFFFFF</item>
+    </style>
+
+    <!-- Bricolage Grotesque bold — for display/hero titles -->
+
+    <!-- Bricolage Grotesque bold — for toolbar titles -->
+    <style name="TextAppearance.App.ToolbarTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:fontWeight">700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Bricolage Grotesque extra-bold — for hero display (72sp) -->
+    <style name="TextAppearance.App.HeroTitle" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">72sp</item>
+        <item name="android:fontWeight">800</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.03</item>
+    </style>
+
+    <!-- Inter Tight — for hero mode pill chip (13sp) -->
+    <style name="TextAppearance.App.HeroModeChip" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/inter_tight</item>
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontWeight">500</item>
+        <item name="android:textColor">@color/hero_gradient_end</item>
+        <item name="android:letterSpacing">0.04</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <!-- Inter Tight Light — for hero subtitle (15sp) -->
+    <style name="TextAppearance.App.HeroSubtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter_tight</item>
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontWeight">300</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">0.06</item>
+    </style>
+
+    <!-- Bricolage Grotesque bold — for card titles (19sp) -->
+    <style name="TextAppearance.App.CardTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">19sp</item>
+        <item name="android:fontWeight">700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Inter Tight Light — for card subtitles (14sp) -->
+    <style name="TextAppearance.App.CardSubtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter_tight</item>
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontWeight">300</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Bricolage Grotesque — for SIP form card titles (20sp) -->
+    <style name="TextAppearance.App.FormTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Bricolage Grotesque — for section headers (14sp, uppercase, accent) -->
+    <style name="TextAppearance.App.SectionHeader" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/hero_gradient_start</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <!-- Inter Tight Light — for card subtitles (legacy alias) -->
+
+    <style name="TextAppearance.App.Chip" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.App.Chip.Choice" parent="Widget.Material3.Chip.Suggestion">
+        <item name="android:textAppearance">@style/TextAppearance.App.Chip</item>
+    </style>
+
+    <!-- ── Dialog text styles ── -->
+
+    <!-- Dialog title: Bricolage Grotesque bold, 22sp -->
+    <style name="TextAppearance.App.DialogTitle" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontWeight">700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Dialog hero title: Bricolage Grotesque bold, 40sp (supervision / full-screen dialogs) -->
+    <style name="TextAppearance.App.DialogHeroTitle" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">40sp</item>
+        <item name="android:fontWeight">700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Dialog body text: Inter Tight regular, 16sp -->
+    <style name="TextAppearance.App.DialogBody" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/inter_tight</item>
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontWeight">400</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Dialog body text: Inter Tight regular, 18sp (larger variant for instructions) -->
+    <style name="TextAppearance.App.DialogBody.Large" parent="TextAppearance.App.DialogBody">
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <!-- Dialog section header: Bricolage Grotesque, 14sp, uppercase -->
+    <style name="TextAppearance.App.DialogSection" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/hero_gradient_start</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <!-- Dialog label: Inter Tight, 14sp (forgot pin, small helper text) -->
+    <style name="TextAppearance.App.DialogLabel" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/inter_tight</item>
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Dialog small label: Inter Tight, 13sp, 60% opacity (spinner labels) -->
+    <style name="TextAppearance.App.DialogHint" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/inter_tight</item>
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:alpha">0.6</item>
+    </style>
+
+    <!-- FAB label: Inter Tight, 11sp -->
+    <style name="TextAppearance.App.FabLabel" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:fontFamily">@font/inter_tight</item>
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/fab_label</item>
+    </style>
+
+    <!-- Call header: caller name (Bricolage bold, 22sp) — kept for compatibility -->
+    <style name="TextAppearance.App.CallHeaderName" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontWeight">700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Call header: alias hero (Bricolage bold, 36sp) — big centered alias -->
+    <style name="TextAppearance.App.CallHeaderAlias" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">36sp</item>
+        <item name="android:fontWeight">700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <!-- Call header: detail items (Inter Tight, 16sp) -->
+    <style name="TextAppearance.App.CallHeaderDetail" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter_tight</item>
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/fab_label</item>
+    </style>
+
+    <!-- Call dialog status text: Inter Tight, 16sp (kept for compatibility) -->
+    <style name="TextAppearance.App.CallStatus" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter_tight</item>
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/call_status_text</item>
+        <item name="android:letterSpacing">0.02</item>
+    </style>
+
+    <!-- Call end hero message: Bricolage Grotesque bold, 28sp -->
+    <style name="TextAppearance.App.CallEndTitle" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontWeight">700</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Call end subtitle: Inter Tight, 15sp -->
+    <style name="TextAppearance.App.CallEndSubtitle" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter_tight</item>
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/call_end_subtitle</item>
+    </style>
+
+    <!-- Call end action button: filled -->
+    <style name="Widget.App.Button.CallAction" parent="Widget.Material3.Button">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">15sp</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:paddingLeft">28dp</item>
+        <item name="android:paddingRight">28dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <!-- Call end action button: outlined -->
+    <style name="Widget.App.Button.CallAction.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/btn_outline_primary</item>
+        <item name="strokeColor">@color/btn_outline_primary</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:paddingLeft">28dp</item>
+        <item name="android:paddingRight">28dp</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <!-- Fully round shape overlay for iOS-style circular FABs -->
+    <style name="ShapeAppearance.App.FAB.Round" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- iOS-style round FAB: answer (green) -->
+    <style name="Widget.App.FAB.Answer" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/fab_answer</item>
+        <item name="fabCustomSize">@dimen/fab_call_size</item>
+        <item name="maxImageSize">@dimen/fab_call_icon_size</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.App.FAB.Round</item>
+        <item name="tint">@color/white</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <!-- iOS-style round FAB: refuse / hangup (red) -->
+    <style name="Widget.App.FAB.Refuse" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/fab_refuse</item>
+        <item name="fabCustomSize">@dimen/fab_call_size</item>
+        <item name="maxImageSize">@dimen/fab_call_icon_size</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.App.FAB.Round</item>
+        <item name="tint">@color/white</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <!-- iOS-style round FAB: door (teal) -->
+    <style name="Widget.App.FAB.Door" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/fab_door</item>
+        <item name="fabCustomSize">@dimen/fab_call_size</item>
+        <item name="maxImageSize">@dimen/fab_call_icon_size</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.App.FAB.Round</item>
+        <item name="tint">@color/white</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <!-- iOS-style round FAB: toggle (mute, speaker, camera) -->
+    <style name="Widget.App.FAB.Toggle" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/fab_toggle_active</item>
+        <item name="fabCustomSize">@dimen/fab_call_size</item>
+        <item name="maxImageSize">@dimen/fab_call_icon_size</item>
+        <item name="shapeAppearanceOverlay">@style/ShapeAppearance.App.FAB.Round</item>
+        <item name="tint">@color/white</item>
+        <item name="elevation">6dp</item>
+    </style>
+
+    <!-- ══════════════════════════════════════════════════════════
+         M3 TYPE SCALE OVERRIDES
+         Sets Inter Tight as the default font for all M3 text appearances.
+         This replaces theme-level fontFamily (which broke textAppearance overrides).
+         ══════════════════════════════════════════════════════════ -->
+    <style name="TextAppearance.App.M3.DisplayLarge" parent="TextAppearance.Material3.DisplayLarge">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.DisplayMedium" parent="TextAppearance.Material3.DisplayMedium">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+    <style name="TextAppearance.App.M3.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/inter_tight</item>
+        <item name="android:fontFamily">@font/inter_tight</item>
+    </style>
+
+    <!-- Popup menu item text: Bricolage Grotesque -->
+    <style name="TextAppearance.App.PopupMenuItem" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/bricolage_grotesque</item>
+        <item name="fontFamily">@font/bricolage_grotesque</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Popup menu widget: rounded background + Bricolage font -->
+    <style name="Widget.App.PopupMenu" parent="Widget.Material3.PopupMenu">
+        <item name="android:popupBackground">@drawable/popup_menu_background</item>
+        <item name="android:textAppearanceLargePopupMenu">@style/TextAppearance.App.PopupMenuItem</item>
+        <item name="android:textAppearanceSmallPopupMenu">@style/TextAppearance.App.PopupMenuItem</item>
+    </style>
+
+    <!-- Theme overlay applied via ContextThemeWrapper in PopupMenu constructor -->
+    <style name="ThemeOverlay.App.PopupMenu" parent="">
+        <item name="popupMenuStyle">@style/Widget.App.PopupMenu</item>
+        <item name="android:popupMenuStyle">@style/Widget.App.PopupMenu</item>
+    </style>
+</resources>

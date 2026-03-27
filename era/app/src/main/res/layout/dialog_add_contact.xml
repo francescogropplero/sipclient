@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+            xmlns:app="http://schemas.android.com/apk/res-auto"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@color/background_color"
+            android:fillViewport="true"
+            android:scrollbars="vertical"
+            android:focusable="true"
+            android:focusableInTouchMode="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Dialog Title -->
+        <TextView
+            android:id="@+id/tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/add_sip_contact"
+            android:textAppearance="@style/TextAppearance.App.DialogTitle"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Section: Contact Type -->
+        <TextView
+            android:id="@+id/tv_section_contact_type"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/contact_type"
+            android:textAppearance="@style/TextAppearance.App.DialogSection"
+            android:layout_marginStart="4dp"
+            android:layout_marginBottom="10dp" />
+
+        <RadioGroup
+            android:id="@+id/type_radio_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <RadioButton
+                android:id="@+id/radio_sip"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="@string/sip_contact"
+                android:textAppearance="@style/TextAppearance.App.DialogBody"
+                android:buttonTint="@color/side_menu"
+                android:padding="8dp"
+                android:background="@android:color/transparent" />
+
+            <RadioButton
+                android:id="@+id/radio_video"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:text="@string/videocitofono"
+                android:textAppearance="@style/TextAppearance.App.DialogBody"
+                android:buttonTint="@color/side_menu"
+                android:padding="8dp"
+                android:background="@android:color/transparent" />
+        </RadioGroup>
+
+        <!-- Section: SIP Details -->
+        <TextView
+            android:id="@+id/tv_section_sip_details"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/sip_details_section"
+            android:textAppearance="@style/TextAppearance.App.DialogSection"
+            android:layout_marginStart="4dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Endpoint -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_endpoint"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="@string/endpoint_is_required"
+            android:textColorHint="@color/til_hint_text_color"
+            app:boxStrokeColor="@color/til_box_stroke_color"
+            app:hintTextColor="@color/til_hint_text_color"
+            app:boxCornerRadiusTopStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusBottomEnd="12dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_endpoint"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="textUri"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Alias -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/til_alias"
+            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            android:hint="@string/alias_optional"
+            android:textColorHint="@color/til_hint_text_color"
+            app:boxStrokeColor="@color/til_box_stroke_color"
+            app:hintTextColor="@color/til_hint_text_color"
+            app:boxCornerRadiusTopStart="12dp"
+            app:boxCornerRadiusTopEnd="12dp"
+            app:boxCornerRadiusBottomStart="12dp"
+            app:boxCornerRadiusBottomEnd="12dp">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/et_alias"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="text"
+                android:textColor="@color/text_primary"
+                android:textSize="16sp" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <!-- Video-specific fields (hidden by default) -->
+        <LinearLayout
+            android:id="@+id/video_fields_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <!-- Section: Intercom Settings -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/intercom_settings_section"
+                android:textAppearance="@style/TextAppearance.App.DialogSection"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="10dp" />
+
+            <!-- Intercom IP -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_intercom_ip"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="@string/intercom_ip"
+                android:textColorHint="@color/til_hint_text_color"
+                app:boxStrokeColor="@color/til_box_stroke_color"
+                app:hintTextColor="@color/til_hint_text_color"
+                app:boxCornerRadiusTopStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusBottomEnd="12dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_intercom_ip"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textUri"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- RTSP Video Stream -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_video_stream"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="@string/rtsp_video_stream_optional"
+                android:textColorHint="@color/til_hint_text_color"
+                app:boxStrokeColor="@color/til_box_stroke_color"
+                app:hintTextColor="@color/til_hint_text_color"
+                app:boxCornerRadiusTopStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusBottomEnd="12dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_video_stream"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textUri"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Brand Spinner -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/select_brand"
+                android:textAppearance="@style/TextAppearance.App.DialogHint"
+                android:layout_marginStart="4dp"
+                android:layout_marginBottom="6dp" />
+
+            <Spinner
+                android:id="@+id/spinner_brand"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:background="@drawable/spinner_white_arrow"
+                android:minHeight="48dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- Section: Door API -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/door_api_section"
+                android:textAppearance="@style/TextAppearance.App.DialogSection"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="10dp" />
+
+            <!-- API URL -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_api_url"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="@string/api_url_required"
+                android:textColorHint="@color/til_hint_text_color"
+                app:boxStrokeColor="@color/til_box_stroke_color"
+                app:hintTextColor="@color/til_hint_text_color"
+                app:boxCornerRadiusTopStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusBottomEnd="12dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_api_url"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textUri"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- API Username -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_api_username"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="@string/api_username"
+                android:textColorHint="@color/til_hint_text_color"
+                app:boxStrokeColor="@color/til_box_stroke_color"
+                app:hintTextColor="@color/til_hint_text_color"
+                app:boxCornerRadiusTopStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusBottomEnd="12dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_api_username"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- API Password (with toggle) -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_api_password"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="@string/api_password"
+                android:textColorHint="@color/til_hint_text_color"
+                app:boxStrokeColor="@color/til_box_stroke_color"
+                app:hintTextColor="@color/til_hint_text_color"
+                app:endIconMode="password_toggle"
+                app:endIconTint="@color/side_menu"
+                app:boxCornerRadiusTopStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusBottomEnd="12dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_api_password"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textPassword"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- Switch Number -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_switch_number"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="@string/switch_number_default_1"
+                android:textColorHint="@color/til_hint_text_color"
+                app:boxStrokeColor="@color/til_box_stroke_color"
+                app:hintTextColor="@color/til_hint_text_color"
+                app:boxCornerRadiusTopStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusBottomEnd="12dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_switch_number"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:text="1"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- API Code (hidden, for IPDoor brand) -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/til_api_code"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="12dp"
+                android:hint="@string/api_code"
+                android:visibility="gone"
+                android:textColorHint="@color/til_hint_text_color"
+                app:boxStrokeColor="@color/til_box_stroke_color"
+                app:hintTextColor="@color/til_hint_text_color"
+                app:boxCornerRadiusTopStart="12dp"
+                app:boxCornerRadiusTopEnd="12dp"
+                app:boxCornerRadiusBottomStart="12dp"
+                app:boxCornerRadiusBottomEnd="12dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/et_api_code"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number"
+                    android:text="0000000"
+                    android:textColor="@color/text_primary"
+                    android:textSize="16sp" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!--
+                Hidden placeholder TextViews: preserve IDs referenced in Kotlin.
+                The old layout used standalone TextViews as labels with visibility
+                toggling. Keeping them as 0dp/gone prevents runtime crashes.
+            -->
+            <TextView
+                android:id="@+id/tv_endpoint"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tv_api_username"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tv_api_password"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tv_switch"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/tv_api_code"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone" />
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

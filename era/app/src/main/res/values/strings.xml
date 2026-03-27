@@ -1,0 +1,277 @@
+<resources>
+    <string name="ok" translatable="false">Ok</string>
+    <string name="app_name" translatable="false">Era</string>
+    <string name="language_menu_settings">Language</string>
+    <string name="intercom_menu" translatable="false">Homepage</string>
+    <string name="settings_menu">Settings</string>
+    <string name="italiano">Italiano</string>
+    <string name="English">English</string>
+    <string name="Français">Français</string>
+    <string name="Deutsch">Deutsch</string>
+    <string name="Español">Español</string>
+    <string name="brightness_level" translatable="false">Brightness level</string>
+    <string name="answer" >Answer</string>
+    <string name="close_call" >Close</string>
+    <string name="automatic_day_night_brightness" >Automatic day/night brightness</string>
+    <string name="scheduled_brightness" >Scheduled automatic brightness</string>
+    <string name="sunrise" >Sunrise</string>
+    <string name="sunset" >Sunset</string>
+    <string name="advanced_settings" >Brightness settings</string>
+    <string name="sip_settings" >SIP settings</string>
+    <string name="brightness_menu" >Brightness</string>
+    <string name="sip_menu" translatable="false">SIP</string>
+    <string name="no_sip_detected_state" >Awaiting valid SIP input</string>
+    <string name="sip_extension_toolbar" >Extension: </string>
+    <string name="enable_auto_answer">Enable auto answer</string>
+    <string name="sip_username">Endpoint</string>
+    <string name="sip_password">Password</string>
+    <string name="sip_server">SIP Server</string>
+    <string name="sip_port">SIP Port</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="invalid_port">Invalid port number. Must be between 1 and 65535</string>
+    <string name="settings_saved">Settings saved successfully</string>
+    <string name="error_updating_sip">Error updating SIP configuration</string>
+    <string name="attention">Warning</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <!-- Contact section-->
+    <string name="contacts">Contacts</string>
+    <string name="endpoint">Endpoint</string>
+    <string name="alias">Alias</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="edit_contact">Edit Contact</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="endpoint_required">Endpoint is required</string>
+    <string name="delete_confirm">Are you sure you want to delete this contact?</string>
+    <string name="confirm_mode_change">Are you sure you want to change? If so, you\'ll need to add new contacts.</string>
+    <string name="invalid_ip_format">IP address is not formatted correctly.</string>
+    <string name="invalid_sip">Invalid SIP address.</string>
+    <string name="sip_not_configured">SIP server not configured</string>
+    <string name="contact_options_title">Contact Options</string>
+    <string name="error_loading_contacts">Error loading contacts</string>
+    <string name="error_saving_contact">Error saving contact</string>
+    <string name="error_deleting_contact">Error deleting contact</string>
+
+    <string name="camera_on" translatable="false">Camera ON</string>
+    <string name="camera_off" translatable="false">Camera OFF</string>
+
+    <!--    Open Door section -->
+    <string name="open_door">Open Door</string>
+    <string name="door_open_error">Error opening door</string>
+    <string name="door_control_not_configured">Door control not configured for this contact</string>
+    <string name="contact_not_found">Contact not found</string>
+    <string name="no_active_call">No active call</string>
+    <string name="api_username">API Username (required)</string>
+    <string name="api_password">API Password (required)</string>
+    <string name="door_control_failed">Failed to control door: %s</string>
+    <string name="door_control_success">Door controlled successfully</string>
+    <string name="api_code">API Code (required)</string>
+    <string name="sip_contact">SIP Contact</string>
+    <string name="videocitofono">Intercom</string>
+    <string name="intercom_ip">Intercom IP (required)</string>
+    <string name="rtsp_video_stream_optional">RTSP Video Stream (optional)</string>
+    <string name="select_brand">Select Brand</string>
+    <string name="api_url_required">API URL (required) - please, keep the placeholders (ip, password, ..) in their {{brackets}}</string>
+    <string name="switch_number_default_1">Switch Number (default 1)</string>
+    <string name="port_default_5060">Port (default 5060)</string>
+    <string name="ip_address">IP Address (required)</string>
+    <string name="identifier_alias">Identifier/Alias (required)</string>
+    <string name="endpoint_is_required">Endpoint (required)</string>
+    <string name="alias_optional">Alias (optional)</string>
+    <string name="add_sip_contact">Add SIP Contact</string>
+    <string name="add_p2p_contact">Add P2P Contact</string>
+    <string name="api_code_required">API code required for IpDoor</string>
+    <string name="credentials_required">Username and Password required</string>
+    <string name="required_field">Field is required</string>
+    <string name="invalid_contact">Invalid contact configuration</string>
+    <string name="alias_required_p2p">Alias is required for P2P SIP contacts</string>
+    <string name="invalid_ip">Invalid IP address</string>
+
+    <string name="call_log_header">Call History</string>
+    <string name="filter_name">Name</string>
+    <string name="filter_from">From</string>
+    <string name="filter_to">To</string>
+    <string name="filter_apply">Filter</string>
+    <string name="filter_remove">Remove filters</string>
+    <string name="no_call_logs">No calls registered</string>
+    <string name="duration">Duration</string>
+    <string name="date_time">Date</string>
+    <string name="dnd_permission_required">Please grant Do Not Disturb access in Settings to enable this feature.</string>
+    <string name="delete_contact">Delete</string>
+
+    <!-- Connection Mode Strings -->
+    <string name="sip_mode" translatable="false">SIP</string>
+    <string name="sip_server_mode_description">SIP Server Mode - Connect through a centralized SIP server</string>
+    <string name="p2p_mode_description">Peer-to-Peer Mode - Direct connection between devices</string>
+
+    <!-- P2P Form Strings -->
+    <string name="p2p_endpoint">P2P Endpoint</string>
+    <string name="p2p_mode" translatable="false">P2P</string>
+    <string name="p2p_url">P2P URL</string>
+    <string name="p2p_port">P2P Port</string>
+    <string name="p2p_mismatch">This device\'s IP seems to be different from the one you entered.</string>
+
+    <!-- Validation Messages -->
+    <string name="invalid_url">Invalid URL format</string>
+
+    <!-- Toolbar Strings -->
+    <string name="p2p_endpoint_toolbar">P2P: </string>
+    <string name="no_p2p_detected_state">No P2P configured</string>
+
+    <string name="auto_answer_title">Auto Answer</string>
+    <string name="connection_title">Server Connection</string>
+    <string name="do_not_disturb">Do Not Disturb</string>
+    <string name="dnd_explanation">The Do Not Disturb mode silences all notifications and automatically declines incoming calls.</string>
+    <string name="auto_answer">Auto Answer</string>
+    <string name="auto_answer_explanation">Auto Answer automatically accepts incoming calls.</string>
+    <string name="unknown">Unknown</string>
+    <string name="_00_00" translatable="false">00:00</string>
+    <string name="technician_mode">Technician Mode</string>
+    <string name="technician_mode_instructions">Technician Mode enables advanced server configuration for managing P2P/SIP contacts and network settings.\n\nInstructions:\n\n• Enter an 8-digit PIN (e.g., 12345678) to activate it.\n\n• Remember your PIN or change it regularly: without it, you cannot re-activate the mode.\n\n• If you have lost the PIN or do not remember it, contact support.</string>
+    <string name="setup_technician_mode">Setup technician mode</string>
+    <string name="invalid_pin_length">Invalid PIN length</string>
+    <string name="login">Login</string>
+    <string name="invalid_pin">Invalid PIN</string>
+    <string name="enter_new_pin">Enter new PIN</string>
+    <string name="confirm_new_pin">Confirm new PIN</string>
+    <string name="pin_changed">PIN changed</string>
+    <string name="pins_do_not_match_or_invalid">PINs did not match or were invalid</string>
+    <string name="technician_mode_activated">Technician mode activated</string>
+    <string name="setup_complete">Setup complete</string>
+    <string name="error_saving_pin">Error saving PIN</string>
+    <string name="login_success">Login successful</string>
+    <string name="error_during_login">Error during login</string>
+    <string name="error_changing_pin">Error changing PIN</string>
+    <string name="technician_mode_expired">Technician mode expired</string>
+    <string name="error_toggling_technician_mode">Error toggling technician mode</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="enter_normal_pin">Enter PIN</string>
+    <string name="technician_mode_active">Technician mode active</string>
+    <string name="technician_mode_deactivated">Technician mode off</string>
+    <string name="setup">Setup</string>
+    <string name="forgot_pin">Forgot your password?</string>
+    <string name="invalid_backdoor_pin_length">Backdoor PIN must be exactly 8 digits</string>
+    <string name="encryption_error">Encryption error. Please try again</string>
+    <string name="enter_backdoor_pin_for_recovery">Enter Backdoor PIN for Recovery</string>
+    <string name="recover_with_backdoor">Recover with Backdoor</string>
+    <string name="technician_mode_required">Technician mode required</string>
+    <string name="settings_call_log_card">Contacts settings</string>
+    <string name="show_call_log">Show call log</string>
+    <string name="contact_settings_explanation">By turning this switch on, you\'ll let the user see the call log in the contact section.</string>
+    <string name="re_register_success">Registered successfully</string>
+    <string name="re_register_error">Register error</string>
+    <string name="sip_reset">Reset</string>
+    <string name="sip_reset_confirm">SIP registration cleared and settings reset</string>
+    <string name="sip_reset_warning">This will unregister from the SIP server and clear all SIP/P2P settings. Continue?</string>
+
+
+    <!-- Supervisions Section -->
+    <string name="supervisions">Supervisions</string>
+    <string name="supervisions_not_configured">Supervisions not configured</string>
+    <string name="supervisions_configure_hint">Go to settings to configure URL and credentials</string>
+
+    <!-- Supervisions Settings -->
+    <string name="supervisions_settings_title">Supervisions Settings</string>
+    <string name="supervisions_settings_description">Configure URL and credentials to access the supervision system</string>
+    <string name="supervisions_url_hint">Server URL</string>
+    <string name="supervisions_user_hint">Username</string>
+    <string name="supervisions_password_hint">Password</string>
+    <string name="supervisions_settings_info">Credentials are saved locally on the device</string>
+    <string name="supervisions_go_to_settings">Configure</string>
+    <string name="supervisions_clear_data">Reset</string>
+    <string name="supervisions_clear_data_confirm">Supervision data reset successfully</string>
+
+    <string name="supervision">Supervision</string>
+    <string name="close">Close</string>
+    <string name="invalid_rtsp_url">Invalid RTSP URL</string>
+    <string name="rtsp_stream_error">Error playing the stream</string>
+    <string name="supervision_not_available">Supervision not available for this contact</string>
+
+    <string name="version_format" translatable="false">Version: %1$s</string>
+
+    <string name="mute">Mute</string>
+    <string name="unmute">Unmute</string>
+    <string name="speaker_on" translatable="false">Speaker</string>
+    <string name="speaker_off" translatable="false">Speaker off</string>
+
+    <!-- Descriptions shown below each checkbox -->
+    <string name="api_description">Manages screen brightness based on your location\'s sunrise and sunset hours</string>
+    <string name="scheduled_description">Manages screen brightness based on what you choose</string>
+    <string name="auto_brightness_description">Day: 07:00–19:00 · Night: 19:00–07:00</string>
+    <string name="day_brightness">Day brightness</string>
+    <string name="night_brightness">Night brightness</string>
+
+    <string name="connection_mode_section">Connection Mode</string>
+    <string name="credentials_section">Credentials</string>
+    <string name="options_section">Options</string>
+    <string name="auto_answer_subtitle">Automatically accept all incoming calls</string>
+
+    <!-- Hero section -->
+    <string name="hero_mode_sip" translatable="false">SIP Mode</string>
+    <string name="hero_mode_p2p" translatable="false">P2P Mode</string>
+    <string name="hero_subtitle" translatable="false">Smart communication</string>
+
+    <!-- Home card subtitles -->
+    <string name="contacts_card_subtitle">Manage your intercom contacts</string>
+    <string name="supervisions_card_subtitle">Monitor live camera feeds</string>
+    <string name="settings_card_subtitle">Configure the device</string>
+    <string name="call_log_card_subtitle">View your call history</string>
+
+    <!-- Settings section header -->
+    <string name="settings_section_configuration">Configuration</string>
+
+    <!-- Settings card subtitles -->
+    <string name="sip_settings_subtitle">Server connection &amp; SIP credentials</string>
+    <string name="brightness_settings_subtitle">Screen brightness scheduling</string>
+    <string name="technician_mode_subtitle">Advanced configuration access</string>
+    <string name="change_pin_subtitle">Update your security PIN</string>
+    <string name="contacts_settings_subtitle">Call log and contacts display</string>
+    <string name="supervision_settings_subtitle">Camera stream credentials</string>
+
+    <string name="supervisions_section_connection">Connection</string>
+    <string name="supervisions_section_authentication">Authentication</string>
+
+    <string name="search">Search..</string>
+    <string name="contact_type">Contact type</string>
+    <string name="sip_details_section">SIP details</string>
+    <string name="p2p_connection_section">P2P connection</string>
+    <string name="intercom_settings_section">Intercom settings</string>
+    <string name="door_api_section">Door API</string>
+
+    <string name="filter_hide">Hide filters</string>
+    <string name="call_direction">Call direction</string>
+
+    <string name="dark_mode_title">Dark Mode</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_service">VoIP Service</string>
+    <string name="notification_channel_service_desc">Keeps the SIP connection alive in background</string>
+    <string name="notification_channel_incoming_call">Incoming Calls</string>
+    <string name="notification_channel_incoming_call_desc">Notifications for incoming calls</string>
+    <string name="notification_service_title">ERA</string>
+    <string name="notification_service_text">Waiting for calls</string>
+    <string name="notification_incoming_call_title">Incoming Call</string>
+    <string name="notification_answer">Answer</string>
+    <string name="notification_decline">Decline</string>
+
+    <!-- Call dialog -->
+    <string name="header_separator" translatable="false"> \u0020\u00B7\u0020 </string>
+    <string name="call_status_ringing">Ringing</string>
+    <string name="call_status_calling">Calling\u2026</string>
+    <string name="call_status_in_call">In call</string>
+    <string name="call_status_ended">Call ended</string>
+    <string name="call_status_busy">%s is busy</string>
+    <string name="call_status_no_answer">%s did not answer</string>
+    <string name="call_status_error">Connection problem</string>
+    <string name="call_end_error_detail">The device or server seems to be experiencing issues. Please check your connection and try again.</string>
+    <string name="call_end_busy_detail">The contact declined or is currently on another call.</string>
+    <string name="call_end_no_answer_detail">The contact did not pick up. You can try again later.</string>
+    <string name="call_status_missed">You missed a call from %s</string>
+    <string name="call_end_missed_detail">The caller hung up before you could answer.</string>
+    <string name="call_end_normal_detail">The call has ended.</string>
+    <string name="back_to_home">Back to home</string>
+    <string name="call_again">Call again</string>
+    <string name="end_call">End call</string>
+</resources>

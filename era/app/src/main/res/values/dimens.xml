@@ -1,0 +1,12 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="bottom_sheet_max_width">420dp</dimen>
+
+    <!-- Call dialog FAB sizes (phone defaults) -->
+    <dimen name="fab_call_size">64dp</dimen>
+    <dimen name="fab_call_icon_size">28dp</dimen>
+    <dimen name="call_state_icon_size">56dp</dimen>
+
+    <!-- Call dialog buttons bottom padding (more space on phones) -->
+    <dimen name="call_buttons_padding_bottom">48dp</dimen>
+</resources>

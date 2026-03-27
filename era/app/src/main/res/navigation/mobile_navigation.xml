@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+            app:startDestination="@+id/nav_intercom">
+    <!-- Navigation view for all the different pages/fragment in the application -->
+    <fragment
+        android:id="@+id/nav_intercom"
+        android:name="era.ui.HomeFragment"
+        android:label="@string/intercom_menu"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="era.ui.settings.SettingsFragment"
+        android:label="@string/settings_menu"
+        tools:layout="@layout/fragment_settings">
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_brightness"
+        android:name="era.ui.settings.subpages.BrightnessFragment"
+        android:label="@string/brightness_menu"
+        tools:layout="@layout/fragment_brightness" />
+    <fragment
+        android:id="@+id/nav_sip"
+        android:name="era.ui.settings.subpages.SipFragment"
+        android:label="@string/sip_menu"
+        tools:layout="@layout/fragment_sip" />
+    <fragment
+        android:id="@+id/nav_call_log"
+        android:name="era.ui.call_log.CallLogFragment"
+        android:label="@string/call_log_header"
+        tools:layout="@layout/fragment_call_log" />
+    <!-- Contacts fragment -->
+    <fragment
+        android:id="@+id/nav_contacts"
+        android:name="era.ui.contacts.ContactsFragment"
+        android:label="@string/contacts"
+        tools:layout="@layout/fragment_contacts">
+        <action
+            android:id="@+id/action_nav_supervisions_to_nav_call_log"
+            app:destination="@id/nav_call_log" />
+    </fragment>
+
+    <!-- Supervisions fragment -->
+    <fragment
+        android:id="@+id/nav_supervisions"
+        android:name="era.ui.supervisions.SupervisionsFragment"
+        android:label="@string/supervisions"
+        tools:layout="@layout/fragment_supervisions">
+        <action
+            android:id="@+id/action_supervisions_to_settings"
+            app:destination="@id/nav_supervisions_settings" />
+    </fragment>
+
+    <!-- Supervisions Settings fragment -->
+    <fragment
+        android:id="@+id/nav_supervisions_settings"
+        android:name="era.ui.supervisions.SupervisionsSettingsFragment"
+        android:label="@string/supervisions_settings_title"
+        tools:layout="@layout/fragment_supervisions_settings" />
+</navigation>

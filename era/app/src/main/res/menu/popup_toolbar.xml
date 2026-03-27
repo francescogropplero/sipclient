@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_technician"
+        android:icon="@drawable/ic_handyman"
+        android:title="@string/technician_mode"
+        android:visible="false" />
+
+    <item
+        android:id="@+id/action_supervision_settings"
+        android:icon="@drawable/settings_input_component_24px"
+        android:title="@string/supervisions_settings_title"
+        android:visible="false" />
+
+    <item
+        android:id="@+id/action_auto_answer"
+        android:icon="@drawable/ic_campaign"
+        android:title="@string/auto_answer_title"
+        android:visible="false" />
+
+    <item
+        android:id="@+id/action_dnd"
+        android:icon="@drawable/ic_notifications"
+        android:title="@string/do_not_disturb" />
+
+    <item
+        android:id="@+id/action_dark_mode"
+        android:icon="@drawable/ic_dark_mode"
+        android:title="@string/dark_mode_title" />
+
+    <item
+        android:id="@+id/action_connection"
+        android:icon="@drawable/ic_connection"
+        android:title="@string/connection_title" />
+
+</menu>

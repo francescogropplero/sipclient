@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tablet item: horizontal row matching table header columns, modernized styling -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="14dp"
+    android:paddingVertical="12dp"
+    android:background="@drawable/border_bottom">
+
+    <!-- Direction Icon -->
+    <ImageView
+        android:id="@+id/iv_direction"
+        android:layout_width="48dp"
+        android:layout_height="32dp"
+        android:src="@drawable/ic_call_missed"
+        android:background="@android:color/transparent"
+        android:scaleType="fitCenter"
+        app:tint="@color/white"
+        android:contentDescription="@string/call_direction" />
+
+    <!-- Alias -->
+    <TextView
+        android:id="@+id/tv_alias"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:layout_marginStart="16dp"
+        android:layout_gravity="center_vertical"
+        android:textAppearance="@style/TextAppearance.App.CardTitle"
+        android:textSize="15sp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        tools:text="sip:100@192.168.1.1 (Portone)" />
+
+    <!-- Duration -->
+    <TextView
+        android:id="@+id/tv_duration"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_gravity="center_vertical"
+        android:textAppearance="@style/TextAppearance.App.CardSubtitle"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        tools:text="2:15" />
+
+    <!-- Date/Time -->
+    <TextView
+        android:id="@+id/tv_start_time"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_gravity="center_vertical"
+        android:textAppearance="@style/TextAppearance.App.CardSubtitle"
+        android:textSize="15sp"
+        tools:text="04/03/2026 14:32" />
+
+    <!-- Hidden fields for logic -->
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        tools:text="ended" />
+
+    <TextView
+        android:id="@+id/tv_direction"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        tools:text="incoming" />
+
+</LinearLayout>

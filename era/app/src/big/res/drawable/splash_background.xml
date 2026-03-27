@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Green gradient background -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#34d399"
+                android:endColor="#1fa67a"
+                android:angle="135"/>
+        </shape>
+    </item>
+    <!-- Centered logo without background -->
+    <item
+        android:gravity="center"
+        android:width="240dp"
+        android:height="240dp">
+        <drawable android:drawable="@drawable/splash_logo_big"/>
+    </item>
+</layer-list>

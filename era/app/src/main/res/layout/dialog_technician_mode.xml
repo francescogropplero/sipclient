@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Status Text -->
+    <TextView
+        android:id="@+id/tv_technician_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/technician_mode"
+        android:textAppearance="@style/TextAppearance.App.DialogTitle"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Instructions Text -->
+    <TextView
+        android:id="@+id/tv_technician_instructions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/technician_mode_instructions"
+        android:textAppearance="@style/TextAppearance.App.DialogBody.Large"
+        android:layout_marginBottom="16dp" android:visibility="gone" />
+
+    <!-- PIN Input Container (First-time setup / Login) -->
+    <LinearLayout
+        android:id="@+id/pin_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/tv_backdoor_pin_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.App.DialogBody.Large"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/et_backdoor_pin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberPassword"
+            android:maxLength="8"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Normal PIN -->
+        <TextView
+            android:id="@+id/tv_normal_pin_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/enter_normal_pin"
+            android:textAppearance="@style/TextAppearance.App.DialogBody.Large"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/et_normal_pin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberPassword"
+            android:maxLength="8"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Submit PIN Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_submit_pin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/ok"
+            android:backgroundTint="@color/highlighted_side_item" />
+
+        <TextView
+            android:id="@+id/tv_forgot_pin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/forgot_pin"
+            android:textAppearance="@style/TextAppearance.App.DialogLabel"
+            android:textColor="@color/side_menu"
+            android:layout_gravity="start"
+            android:layout_marginTop="8dp"
+            android:visibility="gone"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </LinearLayout>
+
+    <!-- Active Mode Controls Container -->
+    <LinearLayout
+        android:id="@+id/switch_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:gravity="center_horizontal">
+
+        <com.github.angads25.toggle.widget.LabeledSwitch
+            android:id="@+id/technician_switch"
+            android:layout_width="106dp"
+            android:layout_height="48dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:scaleX="1.2"
+            android:scaleY="1.2"
+            app:colorBorder="@android:color/transparent"
+            app:colorOff="@color/white"
+            app:colorOn="@color/highlighted_side_item"
+            app:on="false"
+            tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+    </LinearLayout>
+
+    <!-- Change PIN Inline Container (Shown when Change PIN is clicked) -->
+    <LinearLayout
+        android:id="@+id/change_pin_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/enter_new_pin"
+            android:textAppearance="@style/TextAppearance.App.DialogBody.Large"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/et_new_pin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberPassword"
+            android:maxLength="8"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/confirm_new_pin"
+            android:textAppearance="@style/TextAppearance.App.DialogBody.Large"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/et_confirm_pin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberPassword"
+            android:maxLength="8"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Action Buttons for Change PIN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_cancel_change_pin"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:text="@android:string/cancel" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_save_new_pin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/save"
+                android:backgroundTint="@color/highlighted_side_item" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
+</ScrollView>

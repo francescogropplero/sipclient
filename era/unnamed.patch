@@ -1,0 +1,40 @@
+Index: app/src/main/java/com/example/demotest/ui/videocitofonia/VideocitofoniaFragment.kt
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/app/src/main/java/com/example/demotest/ui/videocitofonia/VideocitofoniaFragment.kt b/app/src/main/java/com/example/demotest/ui/videocitofonia/VideocitofoniaFragment.kt
+--- a/app/src/main/java/com/example/demotest/ui/videocitofonia/VideocitofoniaFragment.kt	
++++ b/app/src/main/java/com/example/demotest/ui/videocitofonia/VideocitofoniaFragment.kt	(date 1749021681922)
+@@ -30,6 +30,7 @@
+             when (state) {
+                 Call.State.OutgoingRinging -> {
+                     binding.stato.text = resources.getString(R.string.state_ringing)
++                    core.nativeVideoWindowId = binding.remoteVideo
+                     binding.rispondi.isEnabled = false
+                     binding.chiama.isEnabled = false
+                     binding.chiudi.isEnabled = true
+@@ -44,7 +45,7 @@
+                         call.terminate() // Reject call not meant for this peer
+                         return
+                     }
+-
++                    core.nativeVideoWindowId = binding.remoteVideo
+                     binding.rispondi.isEnabled = true
+                     binding.chiama.isEnabled = false
+                     binding.chiudi.isEnabled = true
+@@ -61,12 +62,13 @@
+ 
+                 Call.State.StreamsRunning -> {
+                     binding.stato.text = resources.getString(R.string.state_connected)
++                    core.nativeVideoWindowId = binding.remoteVideo
+                     binding.chiudi.isEnabled = true
+                     binding.rispondi.isEnabled = false
+                     binding.chiama.isEnabled = false
+                     binding.remoteVideo.isEnabled = true
+                     binding.remoteVideo.visibility = View.VISIBLE
+-                    
++
+                 }
+                 Call.State.Released -> {
+                     binding.chiudi.isEnabled = false

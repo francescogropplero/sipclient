@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="side_menu">#3DCD58</color>
+    <color name="background_color">#333333</color>
+    <color name="highlighted_side_item">#3DCD58</color>
+    <color name="shade01">#008A16</color>
+    <color name="shade02">#3DCD58</color>
+    <color name="hero_gradient_start">#74D680</color>
+    <color name="hero_gradient_end">#3DCD58</color>
+</resources>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Night theme — current dark style, unchanged -->
+    <style name="Theme.Era" parent="Theme.Material3.Dark">
+        <item name="textAppearanceDisplayLarge">@style/TextAppearance.App.M3.DisplayLarge</item>
+        <item name="textAppearanceDisplayMedium">@style/TextAppearance.App.M3.DisplayMedium</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.App.M3.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.App.M3.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.App.M3.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.App.M3.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.App.M3.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.App.M3.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.App.M3.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.App.M3.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.App.M3.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.App.M3.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.App.M3.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.App.M3.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.App.M3.LabelSmall</item>
+
+        <item name="colorPrimary">@color/side_menu</item>
+        <item name="colorPrimaryContainer">@color/side_menu</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryContainer">@color/teal_200</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="colorSurface">@color/background_color</item>
+        <item name="colorSurfaceVariant">@color/card_surface</item>
+        <item name="colorSurfaceContainer">@color/background_color</item>
+        <item name="colorSurfaceContainerLow">@color/background_color</item>
+        <item name="colorSurfaceContainerHigh">@color/background_color</item>
+        <item name="colorSurfaceContainerHighest">@color/card_surface</item>
+        <item name="android:colorBackground">@color/background_color</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_primary</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.App.MaterialAlertDialog</item>
+        <item name="alertDialogTheme">@style/ThemeOverlay.App.MaterialAlertDialog</item>
+
+        <item name="colorControlNormal">@color/white</item>
+
+        <!-- Widget overrides -->
+        <item name="materialButtonStyle">@style/Widget.App.Button</item>
+        <item name="materialButtonOutlinedStyle">@style/Widget.App.Button.Outlined</item>
+        <item name="editTextStyle">@style/Widget.App.EditText</item>
+        <item name="radioButtonStyle">@style/Widget.App.RadioButton</item>
+    </style>
+
+</resources>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Phone portrait item: card-based layout with icon, name, date, duration -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+                                                   xmlns:app="http://schemas.android.com/apk/res-auto"
+                                                   xmlns:tools="http://schemas.android.com/tools"
+                                                   android:layout_width="match_parent"
+                                                   android:layout_height="wrap_content"
+                                                   android:layout_marginStart="16dp"
+                                                   android:layout_marginEnd="16dp"
+                                                   android:layout_marginBottom="8dp"
+                                                   app:cardBackgroundColor="@color/card_surface"
+                                                   app:cardCornerRadius="20dp"
+                                                   app:cardElevation="4dp"
+                                                   app:strokeColor="@color/side_menu"
+                                                   app:strokeWidth="1.5dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Direction icon inside a tinted circle -->
+        <ImageView
+            android:id="@+id/iv_direction"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/call_log_icon_circle_bg"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_call_missed"
+            app:tint="@color/white"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            android:contentDescription="@string/call_direction" />
+
+        <!-- Alias / remote address — primary line -->
+        <TextView
+            android:id="@+id/tv_alias"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textAppearance="@style/TextAppearance.App.CardTitle"
+            android:textSize="15sp"
+            tools:text="sip:100@192.168.1.1 (Portone)"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toEndOf="@id/iv_direction"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Date/time — secondary line -->
+        <TextView
+            android:id="@+id/tv_start_time"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.App.CardSubtitle"
+            android:textSize="13sp"
+            android:alpha="0.65"
+            tools:text="04/03/2026 14:32"
+            app:layout_constraintTop_toBottomOf="@id/tv_alias"
+            app:layout_constraintStart_toEndOf="@id/iv_direction" />
+
+        <!-- Bullet separator -->
+        <TextView
+            android:id="@+id/tv_separator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="2dp"
+            android:text="·"
+            android:textAppearance="@style/TextAppearance.App.CardSubtitle"
+            android:textSize="13sp"
+            android:alpha="0.65"
+            app:layout_constraintTop_toBottomOf="@id/tv_alias"
+            app:layout_constraintStart_toEndOf="@id/tv_start_time"
+            app:layout_constraintBaseline_toBaselineOf="@id/tv_start_time" />
+
+        <!-- Duration — secondary line, after date -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.App.CardSubtitle"
+            android:textSize="13sp"
+            android:alpha="0.65"
+            tools:text="2:15"
+            app:layout_constraintTop_toBottomOf="@id/tv_alias"
+            app:layout_constraintStart_toEndOf="@id/tv_separator"
+            app:layout_constraintBaseline_toBaselineOf="@id/tv_start_time" />
+
+        <!-- Hidden fields for logic (preserved from old layout) -->
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            tools:text="ended" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            tools:text="incoming" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#48cae4</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#ef233c</color>
+    <color name="green">#00FF7F</color>
+    <color name="fab_answer">#34C759</color>
+    <color name="fab_refuse">#FF3B30</color>
+    <color name="fab_door">#26A69A</color>
+    <color name="fab_toggle_active">#455A64</color>
+    <color name="fab_toggle_inactive">#78909C</color>
+    <color name="fab_toggle_danger">#F44336</color>
+    <color name="fab_label">#B0B0B0</color>
+    <color name="card_surface">#3D3D3D</color>
+    <color name="hint_text">#99FFFFFF</color>
+
+    <!-- Semantic tokens — light mode -->
+    <color name="surface_background">#FFFFFF</color>
+    <color name="card_surface_semantic">#F5F5F5</color>
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_hint">#66000000</color>
+    <color name="input_stroke">#80000000</color>
+    <color name="text_input_stroke_color">#80000000</color>
+    <color name="divider_color">#1F000000</color>
+
+    <!-- Call dialog -->
+    <color name="call_status_text">#78909C</color>
+    <color name="call_end_subtitle">#90A4AE</color>
+    <color name="call_ringing_icon">#455A64</color>
+    <color name="btn_outline_primary">#455A64</color>
+</resources>

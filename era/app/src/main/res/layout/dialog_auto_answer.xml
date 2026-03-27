@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/auto_answer_explanation"
+        android:textAppearance="@style/TextAppearance.App.DialogBody" />
+
+    <com.github.angads25.toggle.widget.LabeledSwitch
+        android:id="@+id/auto_answer_switch"
+        android:layout_width="106dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="44dp"
+        android:layout_marginBottom="8dp"
+        android:paddingHorizontal="82dp"
+        android:scaleX="1.2"
+        android:scaleY="1.2"
+        android:textSize="16sp"
+        app:colorBorder="@android:color/transparent"
+        app:colorOff="@color/white"
+        app:colorOn="@color/highlighted_side_item"
+        app:on="false"
+        tools:ignore="UseSwitchCompatOrMaterialXml" />
+</LinearLayout>

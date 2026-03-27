@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode — Big variant -->
+    <color name="side_menu">#1fa67a</color>
+    <color name="background_color">#1A2E26</color>
+    <color name="highlighted_side_item">#007149</color>
+    <color name="shade01">#1fa67a</color>
+    <color name="shade02">#1fa67a</color>
+    <color name="card_surface">#243D33</color>
+    <color name="hero_gradient_start">#34d399</color>
+    <color name="hero_gradient_end">#1fa67a</color>
+    <color name="splash_background">#1FA67A</color>
+</resources>
